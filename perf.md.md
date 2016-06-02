@@ -25,6 +25,6 @@ Performance Test Results
 
 | concurrent threads/sec  |  array length in request body | message rate  | response time graph  | cpu/mem  |
 |---|---|:---:|:---:|:---:|
-| 500  | 1  | [<img src="images/500-1-rabbit.png" width="60" height="60" />](images/500-1-rabbit.png)  |  [<img src="images/500-1-jvm.png" width="60" height="60" />](images/500-1-jvm.png) | [<img src="images/500-1-jmeter.png" width="60" height="60" />](images/500-1-jmeter.png)  |
+| 500  | 1  | [<img src="images/500-1-rabbit.png" width="60" height="60" />](images/500-1-rabbit.png)  |  [<img src="images/500-1-jmeter.png" width="60" height="60" />](images/500-1-jmeter.png) | [<img src="images/500-1-jvm.png" width="60" height="60" />](images/500-1-jvm.png)  |
 | 500  |  10 |   |   |   |
 | 500  |  100 |   |   |   |
