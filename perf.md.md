@@ -67,4 +67,4 @@ Performance Test Results
 | 500  |  10 | [<img src="images/500-10-rabbit.png" width="60" height="60" />](images/500-10-rabbit.png)  |  [<img src="images/500-10-jmeter.png" width="60" height="60" />](images/500-10-jmeter.png) | [<img src="images/500-10-jvm.png" width="60" height="60" />](images/500-10-jvm.png)  |
 | 500  |  100 | [<img src="images/500-100-rabbit.png" width="60" height="60" />](images/500-100-rabbit.png)  |  [<img src="images/500-100-jmeter.png" width="60" height="60" />](images/500-100-jmeter.png) | [<img src="images/500-100-jvm.png" width="60" height="60" />](images/500-100-jvm.png)  |
 
-**Note** that the message rate did not reach 50k/sec as we expected and that the response time of the HTTP calls became slow (6 -7 secondes). We believe that we reach the performance bottleneck under the current computing resources.
+**Note** that the message rate did not reach 50k/sec as we expected and that the response time of the HTTP calls became slow (6 -7 seconds). We believe that we reach the performance bottleneck under the current computing resources.
