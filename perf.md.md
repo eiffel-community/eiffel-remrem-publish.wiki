@@ -22,7 +22,7 @@ CentOS Linux release 7.2.1511 (Core)
 
 Tomcat Config
 -------------
-conf/server.xml
+apache-tomcat-7.0.69/conf/server.xml
 ```bash
 <Connector port="8080" maxThreads="1500" protocol="org.apache.coyote.http11.Http11NioProtocol"
                connectionTimeout="20000"
@@ -31,7 +31,32 @@ conf/server.xml
 
 Input Samples
 -------------
-[bash-json.tar.gz](files/bash-json.tar.gz)
+The messages used in the tests are duplicated from
+```
+{
+  "1measdfasfta": {
+    "type": "EiffelActi\"\"vityStartedEvent",
+    "version": "1.0",
+    "time": 1234567890,
+    "domainId": "example.domain",
+    "id": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeee0^^^^"
+  },
+  "data": {
+    "executionUri": "https://my.jenkins.host/myJob/43",
+    "liveLogs": [
+      {
+       "name": "My build log",
+       "uri": "file:///tmp/logs/data.log"
+      }
+    ]
+  },
+  "links": {
+    "activityExecution": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeee1",
+    "previousActivityExecution": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeee2"
+  }
+}
+```
+More input samples can be found in [bash-json.tar.gz](files/bash-json.tar.gz).
 
 Performance Test Results
 -------------
