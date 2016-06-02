@@ -1,0 +1,17 @@
+Performance Engineering
+===================
+
+Tools
+-------------
+- [jvisualvm](https://docs.oracle.com/javase/8/docs/technotes/tools/unix/jvisualvm.html)
+- [Apache JMeter](http://jmeter.apache.org/)
+- [RabbitMQ Management Plugin](https://www.rabbitmq.com/management.html)
+
+Performance Test Results
+-------------
+
+| concurrent threads/sec  |  array length in request body | message rate  | response time graph  | cpu/mem  |
+|---|---|:---:|:---:|:---:|
+| 500  | 1  | [<img src="images/500-1-rabbit.png" width="60" height="60" />](images/500-1-rabbit.png)  |  [<img src="images/500-1-jvm.png" width="60" height="60" />](images/500-1-jvm.png) | [<img src="images/500-1-jmeter.png" width="60" height="60" />](images/500-1-jmeter.png)  |
+| 500  |  10 |   |   |   |
+| 500  |  100 |   |   |   |
