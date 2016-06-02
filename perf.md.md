@@ -7,14 +7,19 @@ Tools
 - [Apache JMeter](http://jmeter.apache.org/)
 - [RabbitMQ Management Plugin](https://www.rabbitmq.com/management.html)
 
-Hardware
+Computing Resources
 -------------
 ```bash
 $ nproc 
 4
 $ cat /proc/meminfo
 MemTotal:        8011216 kB
+$ uname -m
+x86_64
+$ cat /etc/*-release
+CentOS Linux release 7.2.1511 (Core) 
 ```
+
 Performance Test Results
 -------------
 
