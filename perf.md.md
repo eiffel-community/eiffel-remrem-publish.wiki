@@ -20,6 +20,15 @@ $ cat /etc/*-release
 CentOS Linux release 7.2.1511 (Core) 
 ```
 
+Tomcat Config
+-------------
+conf/server.xml
+```bash
+<Connector port="8080" maxThreads="1500" protocol="org.apache.coyote.http11.Http11NioProtocol"
+               connectionTimeout="20000"
+               redirectPort="8443" />
+```
+
 Input Samples
 -------------
 [bash-json.tar.gz](files/bash-json.tar.gz)
