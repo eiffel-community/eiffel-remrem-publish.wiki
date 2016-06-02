@@ -4,7 +4,7 @@ Performance Engineering
 Tools
 -------------
 - [jvisualvm](https://docs.oracle.com/javase/8/docs/technotes/tools/unix/jvisualvm.html)
-- [Apache JMeter](http://jmeter.apache.org/)
+- [Apache JMeter](http://jmeter.apache.org/): [remrem-publish.jmx](files/remrem-publish.jmx)
 - [RabbitMQ Management Plugin](https://www.rabbitmq.com/management.html)
 
 Computing Resources
