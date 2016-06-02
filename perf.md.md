@@ -7,6 +7,14 @@ Tools
 - [Apache JMeter](http://jmeter.apache.org/)
 - [RabbitMQ Management Plugin](https://www.rabbitmq.com/management.html)
 
+Hardware
+-------------
+```bash
+$ nproc 
+4
+$ cat /proc/meminfo
+MemTotal:        8011216 kB
+```
 Performance Test Results
 -------------
 
