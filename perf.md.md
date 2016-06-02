@@ -20,7 +20,7 @@ $ cat /etc/*-release
 CentOS Linux release 7.2.1511 (Core) 
 ```
 
-samples of input
+Input Samples
 -------------
 [bash-json.tar.gz](files/bash-json.tar.gz)
 
