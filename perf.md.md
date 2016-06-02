@@ -34,7 +34,7 @@ Input Samples
 The messages used in the tests are duplicated from
 ```
 {
-  "1measdfasfta": {
+  "meta": {
     "type": "EiffelActi\"\"vityStartedEvent",
     "version": "1.0",
     "time": 1234567890,
